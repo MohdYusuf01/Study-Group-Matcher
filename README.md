@@ -1,5 +1,3 @@
-# 📚 StudyMatch — AI-Powered Study Group Matcher
-
 A full-stack MERN application that uses AI to match students into productive study groups, with real-time communication, scheduling, progress tracking, gamification, and AI-powered learning assistance.
 
 ## 🚀 Quick Start
